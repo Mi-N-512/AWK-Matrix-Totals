@@ -1,0 +1,4 @@
+*.awk linguist-language=Awk
+*.csv linguist-detectable=false
+README.md linguist-documentation
+
